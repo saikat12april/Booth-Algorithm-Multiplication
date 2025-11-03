@@ -1,0 +1,6 @@
+=== COMPARISON RESULTS ===
+
+Sequential Execution Time: 0.035000 seconds
+Parallel Execution Time:   0.004000 seconds
+Speedup: 8.75x
+Performance Gain: 775.00%

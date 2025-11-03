@@ -1,0 +1,28 @@
+# Compiled source files
+*.o
+*.out
+*.exe
+*.obj
+*.a
+*.so
+*.dll
+
+# Build folders
+/build/
+bin/
+
+# # Dataset and result logs (optional)
+# *.txt
+# !dataset/input_data.txt
+# !results/.gitkeep
+
+# Temporary / system files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.bak
+*.tmp
