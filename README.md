@@ -20,29 +20,6 @@ All input data, results, and comparison metrics are structured for automated tes
 
 ## 2. Project Structure
 
-Booths-Multiplication/
-│
-├── dataset/
-│ └── input_data.txt
-│
-├── results/
-│ ├── sequential_results.txt
-│ ├── parallel_results_2_threads.txt
-│ ├── parallel_results_4_threads.txt
-│ ├── parallel_results_8_threads.txt
-│ ├── comparison.txt
-│
-├── src/
-│ ├── booth_sequential.c
-│ └── booth_parallel.c
-│
-├── Makefile
-├── .gitignore
-└── README.md
-
-
-
-
 - **dataset/** – Contains input binary pairs (multiplicand and multiplier) of 5 bits each.  
 - **results/** – Contains generated results and performance metrics.  
 - **src/** – Source code for sequential and parallel implementations.  
